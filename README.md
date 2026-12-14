@@ -1,0 +1,57 @@
+# AI journal – EBC4084 Digital Value Creation, individual paper
+
+**What this repository is.** The documented record of how generative AI is used while I prepare my individual final paper for *Digital Value Creation* (EBC4084, Maastricht University SBE): a journal-style referee review of the working paper *"Valuing the Uncertain: Identifying AI Investment Preferences in Organizations"* by Victoria Sofia Santos Gabriel ([ICIS 2026 Proceedings](https://aisel.aisnet.org/icis2026/orgstrategy/orgstrategy/3)). The course requires students to keep a journal of GenAI prompts and outputs; this repository is that journal.
+
+> **Statement of authorship.** AI agents in this setup produce **arguments, evidence checks and an argument map**. They do **not** write any text of the review. I read the paper myself and write the summary (Section I) and the review (Sections II-V of the Appendix D form) **myself, in my own words**. Where I use or reject an AI argument, I say so in the "Santiago's decision / what I used" part of the relevant journal entry.
+
+Deadline: Friday 18 December 2026, 23:59.
+
+## Journal index (chronological)
+
+All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06 onward are the debate and my own use of it and are **pending** (files are added when each step is done).
+
+| # | Date | Step | Agent role | Status | Entry |
+|---|---|---|---|---|---|
+| 01 | 2026-12-14 | Design discussion: how to use AI for this review (Judge instead of drafting agent) | Grok Bot (assistant) | done | [journal/2026-12-14-01-design-discussion.md](journal/2026-12-14-01-design-discussion.md) |
+| 02 | 2026-12-14 | Scope request: public repo, ingest every reference, diagram; journal as centrepiece | Grok Bot → executor | done | [journal/2026-12-14-02-repo-and-scope-request.md](journal/2026-12-14-02-repo-and-scope-request.md) |
+| 03 | 2026-12-14 | Literature digest of all 40 references + course links + synthesis themes | Executor (research) | done | [journal/2026-12-14-03-literature-digest.md](journal/2026-12-14-03-literature-digest.md) |
+| 04 | 2026-12-14 | Architecture diagram of the agent debate | Executor (diagram) | done | [journal/2026-12-14-04-architecture-diagram.md](journal/2026-12-14-04-architecture-diagram.md) |
+| 05 | 2026-12-14 | Role instructions for Critic, Optimist and Judge | Executor (drafting prompts) | done | [journal/2026-12-14-05-agent-instructions.md](journal/2026-12-14-05-agent-instructions.md) |
+| 06 | pending | Round 0: Critic and Optimist, independent | Critic, Optimist | pending | `journal/…-06-round-0.md` → [debate/](debate/) |
+| 07 | pending | Rebuttal round 1 | Critic, Optimist | pending | `journal/…-07-rebuttal-1.md` |
+| 08 | pending | Rebuttal round 2 | Critic, Optimist | pending | `journal/…-08-rebuttal-2.md` |
+| 09 | pending | Judge memo (argument map, score ranges, open questions – no prose) | Judge | pending | `journal/…-09-judge-memo.md` |
+| 10 | pending | My own verification against the paper and drafting decisions | Santiago | pending | `journal/…-10-my-writing-decisions.md` |
+
+Every entry records: date and time, tool, agent role, the exact prompt or instructions, the output (or a link to it), and my decision on what I used.
+
+## How AI is used – and how it is not
+
+| Used for | Not used for |
+|---|---|
+| Collecting and summarising abstracts of the paper's references, to give the agents shared background | Writing or rephrasing any sentence of the summary or the review |
+| Generating opposing arguments (Critic vs Optimist) with page citations to check | Deciding scores, the recommendation or what goes into the paper |
+| An argument map and suggested score *ranges* (Judge) as a starting point for my own judgement | Producing text that I would present as my own |
+| Optional fact-check of my finished draft against the paper, on request (lists discrepancies only) | Replacing my reading of the paper |
+
+Known limits: abstracts and book blurbs are weaker evidence than full texts (the digest labels the basis of every entry); agent claims are leads that I verify against the paper before using them.
+
+## Architecture of the agent debate
+
+![Architecture of the agent debate](diagram/architecture.png)
+
+Source: [diagram/architecture.mmd](diagram/architecture.mmd) (Mermaid). The debate runs in three stages: independent round 0 by the Critic (Appendix D Section III) and the Optimist (Section II); two rebuttal rounds in which each receives the other's arguments; and a Judge that maps which arguments survived and suggests 1-5 score ranges for the nine criteria. The Judge writes no report prose. I then write the review myself.
+
+## Folder guide (supporting evidence for the journal)
+
+| Folder | Content |
+|---|---|
+| [journal/](journal/) | One markdown file per step: `YYYY-MM-DD-NN-<step>.md`, with prompt, output and my decision. Start here. |
+| [literature/](literature/) | [references.md](literature/references.md) (digest of every reference in the paper's list, with source basis for each), [course-links.md](literature/course-links.md) (related syllabus readings), [synthesis.md](literature/synthesis.md) (cross-cutting themes for the agents) |
+| [agents/](agents/) | The instruction files given to the [Critic](agents/critic.md), [Optimist](agents/optimist.md) and [Judge](agents/judge.md) |
+| [debate/](debate/) | Unedited agent outputs (round 0, rebuttals, judge memo); empty until Phase 2 runs – see [debate/README.md](debate/README.md) |
+| [diagram/](diagram/) | `architecture.mmd` and `architecture.png` |
+
+## Copyright note
+
+The working paper and the course syllabus are **not** reproduced here. The repository contains links, citations, paraphrased abstracts and short quotes only.
