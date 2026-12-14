@@ -5,7 +5,7 @@
 **Tool and purpose.** I used Grok Bot, an AI assistant, as a sparring partner while preparing my review of Santos Gabriel (2026), "Valuing the Uncertain: Identifying AI Investment Preferences in Organizations". The aim was to test my reading of the paper against opposing arguments, not to produce text. In line with the course's GenAI policy, I wrote the review myself. Every prompt and output is logged in this repository.
 
 **Workflow (14 December 2026), see diagram.**
-1. **Literature digest.** The assistant summarised the paper's 40 references and noted how the paper uses each one. It then checked them against full texts wherever a legal copy was available (17 of 40); see `literature/verification-report.md`.
+1. **Literature digest.** The assistant summarised the paper's 40 references and noted how the paper uses each one. It then checked them against full texts wherever a legal copy was available (20 of 40); see `literature/verification-report.md`.
 2. **Two opposing agents.** A Critic agent looked for shortcomings (Appendix D, section III) and an Optimist agent looked for strengths (section II). Each had to cite the paper's page or table for every claim. They worked independently first, then answered each other over two rebuttal rounds.
 3. **Judge agent.** A third agent compared the final positions, re-checked the key numbers against the paper, and produced an argument map in bullet points (surviving arguments, score ranges, open questions), without writing review text.
 
@@ -36,6 +36,7 @@ All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06-09 are the d
 | 08b | 2026-12-14 | Rebuttal round 2 (final): Optimist | Optimist | done | [journal/2026-12-14-08b-rebuttal2-optimist.md](journal/2026-12-14-08b-rebuttal2-optimist.md) → [debate/optimist-r2.md](debate/optimist-r2.md) |
 | 09 | 2026-12-14 | Judge memo (argument map, score ranges, open questions – no prose) | Judge | done | [journal/2026-12-14-09-judge.md](journal/2026-12-14-09-judge.md) → [debate/judge-memo.md](debate/judge-memo.md) |
 | 09b | 2026-12-14 | Literature verification against full texts (17 of 40 checked; claim-by-claim report; Judge addendum) | Executor (research) | done | [journal/2026-12-14-10-literature-verification.md](journal/2026-12-14-10-literature-verification.md) → [literature/verification-report.md](literature/verification-report.md) |
+| 09c | 2026-12-14 | Library PDFs checked: Queiroz 2024, De Bekker-Grob 2012, Camerer & Weber 1992, Brynjolfsson et al. 2021 published (full text now 20 of 40) | Executor (research) | done | [journal/2026-12-14-09c-library-pdfs.md](journal/2026-12-14-09c-library-pdfs.md) → [literature/verification-report.md](literature/verification-report.md) |
 | 10 | pending | My own verification against the paper and drafting decisions | Santiago | pending | `journal/…-10-my-writing-decisions.md` |
 
 Every entry records: date and time, tool, agent role, the exact prompt or instructions, the output (or a link to it), and my decision on what I used.

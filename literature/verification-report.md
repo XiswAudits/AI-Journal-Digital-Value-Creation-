@@ -4,6 +4,8 @@ Second-pass check requested on 14 December 2026. In the first pass (see [`refere
 
 ## Results in numbers
 
+*First-pass counts (before the library PDFs). See "Update 2" below for the current counts: 20 of 40 checked against a full text.*
+
 | Basis | Count | References |
 |---|---|---|
 | Full text checked | **17** of 40 | Tervonen 2018; Jonker 2022; Hauber 2016; Hiligsmann 2014; Benbya 2021; Berente 2021; Rai 2020; Van Den Berg 2019; Sting 2024; Brynjolfsson, Rock & Syverson (working-paper version); Brynjolfsson 1993 (working-paper version); Farbey 1992; Ellsberg 1961; Kahneman & Tversky 1979; Verhoef 2021; Chen 2012; McKinsey 2025 (web article) |
@@ -60,14 +62,58 @@ Three of the 17 are not the exact version the paper cites: Brynjolfsson, Rock & 
 | 32 | Digital transformation changes the metrics used to calibrate performance | Verhoef et al. (2021) | **SUPPORTED** | Abstract, p. 2: digital transformation "bears consequences for the metrics used to calibrate performance". | Context only |
 | 33 | Traditional cost-benefit evaluation applies where use cases are predictable (paper p. 3) | Joshi & Pant (2008) | **PARTLY SUPPORTED (abstract-level)** | Only an abstract-length extract was readable: "Use of strict financial evaluation criteria is suggested for discretionary projects." | Context only |
 
+## Update 2 (14 December 2026, 13:30): PDFs from the Maastricht library
+
+Santiago downloaded four papers through the library. Five files were received; two of them are byte-identical copies of the same paper (Camerer & Weber 1992). The files are kept locally and are **not** in this repository.
+
+| File received | Identified as | Version |
+|---|---|---|
+| 1 | Queiroz, Anand & Baird (2024), JMIS 41(3), 682-707 | published version, 27 PDF pages |
+| 2 | De Bekker-Grob, Ryan & Gerard (2012), Health Economics 21(2), 145-172 | published version, 28 PDF pages |
+| 3 and 4 | Camerer & Weber (1992), JRU 5(4), 325-370 (the same file twice) | published version, 46 PDF pages |
+| 5 | Brynjolfsson, Rock & Syverson (2021), AEJ Macroeconomics 13(1), 333-372 | **published version**, 40 PDF pages (the earlier pass used the 2018 working paper) |
+
+**New counts.**
+
+| Basis | Count | References |
+|---|---|---|
+| Full text checked | **20** of 40 | the 17 listed above, plus Queiroz 2024, De Bekker-Grob 2012, Camerer & Weber 1992; Brynjolfsson, Rock & Syverson now read in the **published** 2021 version |
+| Book: some chapters checked | 1 | Train 2001 (English chapters 1, 2, 3, 6, 12 of 14) |
+| Book: not checked | 7 | unchanged |
+| Article: abstract, teaser or short extract only | 12 | Bogodistov & Ostern 2019; Kohli & Devaraj 2004; Henfridsson & Bygstad 2013; Haefner 2021; Mithas & Rust 2016; Wamba-Taguimdje 2020; Bacon 1992; Joshi & Pant 2008 (partial extract); Davenport 1989; Davenport 2013; Davenport & Ronanki 2018; Ransbotham 2018 |
+| **Total** | **40** | |
+
+Page numbers in the tables below: "PDF p." is the page of the downloaded PDF; "print p." is the journal page printed on that page. For Queiroz, print page = PDF page + 680; De Bekker-Grob: + 144; Camerer & Weber: + 324; Brynjolfsson et al.: + 332.
+
+### New claim checks
+
+| # | Claim | Source (version read) | Verdict | Quote and page | Where the debate used it |
+|---|---|---|---|---|---|
+| 34 | Queiroz et al. separate *action autonomy* and *learning autonomy* | Queiroz et al. (2024), published | **SUPPORTED** | PDF p. 10 / print p. 690: "We propose classification of AI based on the degree of autonomy of an AI and propose decomposition of AI autonomy into two types: action autonomy and learning autonomy." Table 2 (same page) is a 2 x 2: action autonomy low ("Augments") vs high ("Automates"); learning autonomy low ("Offline learning; Static") vs high ("Online learning; Dynamic"). | C6 (critic-r0), O3 (optimist-r0), judge §5 |
+| 35 | Queiroz et al. is conceptual, with propositions on AI appraisal | Queiroz et al. (2024) | **SUPPORTED** | PDF p. 2 / print p. 682 (abstract): "(1) development of an AI classification (foundational typology) ... and (2) development of propositions that leverage time-situated agency and the AI classification to explicate how managers' delegation preferences influence their AI investment appraisal." PDF p. 17 / print p. 697: "our work is limited by the theoretical development approach taken, which does not empirically test our typology or propositions." | O3 (critic-r1 concede; optimist-r0) |
+| 36 | Queiroz et al. is the closest prior work on managers' appraisal of AI investments | Queiroz et al. (2024) | **SUPPORTED (as closest prior work on the topic); overlap is partial** | Same topic: PDF p. 3 / print p. 683: "How do managers' AI delegation preferences impact their appraisal of AI investments?"; PDF p. 17 / print p. 697: "our study contributes to the IS investment literature by focusing on managers' preferences at the pre-adoption stage." Different in kind: it is theory only (row 35) and organises appraisal around delegation and temporal tone, not attribute trade-offs. There is no "modular", "probabilit" or discrete-choice method in it, and no AI-vs-BI comparison. | O3, criterion 5, C6 |
+| 37 | Paper p. 13: "Queiroz et al. (2024) indicate that managerial appraisal of AI investments involves careful evaluation of potential risks and uncertainties before committing resources, as well as consideration of strategic value and delegation preferences" | Queiroz et al. (2024) | **PARTLY SUPPORTED** | Supported as a premise: PDF p. 2 / print p. 682: "AI investments are fraught with risks and uncertainties. Thus, managers are likely to carefully evaluate potential AI investments before committing to investing." Delegation: PDF p. 7 / print p. 687: "managers are likely to draw upon their preferences for level of delegation, especially with respect to expected benefits and risks." "Strategic value" does not occur ("strategic" appears only in author biographies and the reference list). The word "indicate" suggests findings; the paper reports none (row 35). | O3 (optimist-r0 quote of p. 13) |
+| 38 | Paper's contribution: "offer novel insights into AI investment decision behavior" (p. 15); "extend current research by providing a differentiated, empirically grounded perspective on the attributes driving AI investment decisions" (p. 16) | Queiroz et al. (2024) | **Novelty partly narrowed, not removed** | Queiroz supplies a theory of *how managers appraise AI investments* and asks for empirical work, but does not estimate attribute weights. The paper's empirical angle (attribute weights, WTT, AI vs BI) is not in Queiroz. The paper never positions itself against Queiroz's typology or propositions (cited once, p. 13). It also uses one three-level autonomy attribute, whereas Queiroz splits autonomy into action and learning, and its adaptability attribute is close to Queiroz's learning autonomy (PDF p. 13 / print p. 693: self-learning AI "enables value creation through dynamic adaptability"). | O3 (both sides: positioning needed), criterion 5 |
+| 39 | Paper p. 11: WTT computed "only for levels with statistically significant coefficients", following de Bekker-Grob et al. (2012) and Train (2001) | De Bekker-Grob et al. (2012), published | **NOT FOUND IN SOURCE** | The full text contains no occurrence of "significan" (0 matches) and nothing on restricting willingness-to-pay or marginal rates of substitution to significant coefficients. WTP is described as "a commonly used output from DCEs" (PDF p. 11 / print p. 155), with issues such as "sensitivity of WTP estimates to the range of levels of the price proxy". Together with the Train check (row 11), neither cited source states the rule. | C3 (critic-r0 "unverified"; judge §6 open question) |
+| 40 | De Bekker-Grob gives DCE sample-size norms | De Bekker-Grob et al. (2012) | **NOT FOUND IN SOURCE** | No sample-size recommendation or norm is stated. The only sample-size mention is an example: "Study C19 faced a relatively small sample size (n = 57); therefore, only the intercepts were assumed random" (PDF p. 6 / print p. 150), about mixed-logit estimation, not a minimum. C4 (n = 63) therefore gets no benchmark from this source. | C4 (no debate use of this source for sample size found; checked because requested) |
+| 41 | The field moved toward efficient designs and flexible models | De Bekker-Grob et al. (2012) | **SUPPORTED** | Abstract, PDF p. 1 / print p. 145: "There has also been a shift towards statistically more efficient designs and flexible econometric models." | C2, C4 (critic-r0) |
+| 42 | Deleting respondents who fail rationality tests may be inappropriate | De Bekker-Grob et al. (2012) | **SUPPORTED (relevant to C1, not used by the debate)** | PDF p. 8 / print p. 152: "Lancsar and Louviere (2006) argue that deletion of such respondents may be inappropriate since such responses may be valid. ... Deleting such respondents may therefore result in the removal of valid preferences, which in turn may reduce statistical efficiency and/or result in sample selection bias." This cuts both ways for C1: it warns against excluding, but the paper excluded nobody. | Not used in the debate |
+| 43 | Ambiguity aversion means preferring known-probability bets | Camerer & Weber (1992), published | **SUPPORTED** | Abstract, PDF p. 1 / print p. 325: "people prefer to bet on events they know more about, even when their beliefs are held constant. (They are averse to ambiguity, or uncertainty about probability.)" PDF p. 4 / print p. 328: "people prefer acts with a known probability of winning." | C5 (critic-r0, critic-r1, critic-r2, optimist-r0) |
+| 44 | Ambiguity aversion predicts a penalty for ambiguous options, not that a stated probability becomes irrelevant | Camerer & Weber (1992) | **SUPPORTED (debate reading); the paper's "discounting the informational weight" is NOT FOUND IN SOURCE** | The evidence reviewed is about preferring or paying to avoid ambiguous bets, e.g. PDF p. 11 / print p. 335: "Subjects were willing to pay an average ambiguity premium of 20% of expected value to bet on the known urn". No passage says decision-makers ignore or discount a probability attribute. Nuance: ambiguity preference exists too, mostly at low probabilities and for losses (table, PDF p. 10 / print p. 334; PDF p. 11 / print p. 335). | C5 (critic-r0, critic-r2) |
+| 45 | Ambiguity can come from source credibility (relevant to the paper's "less verifiable" wording, p. 4) | Camerer & Weber (1992) | **SUPPORTED (context)** | PDF p. 6 / print p. 330: "Source credibility and expert disagreement. Credibility of sources creates an important kind of ambiguity". This supports treating low credibility of stated AI success probabilities as ambiguity. | C5 (background) |
+| 46 | Paper p. 1: AI as a GPT is "often in a 'trapped' state" (Brynjolfsson et al., 2021) | Brynjolfsson, Rock & Syverson (2021), **published AEJ version** | **NOT FOUND IN SOURCE** | No occurrence of "trap" in the 40-page published article (0 matches), as in the working paper. The quotation marks in the paper suggest a quotation, but the cited source does not contain the word. | Not argued in the debate; new minor attribution point |
+| 47 | GPTs like AI require complementary investments; the J-curve is a dynamic, aggregate argument | Brynjolfsson, Rock & Syverson (2021), published | **SUPPORTED** | Abstract, PDF p. 1 / print p. 333: "General purpose technologies (GPTs) like AI enable and require significant complementary investments. These investments are often intangible and poorly measured in national accounts." PDF p. 2 / print p. 334: "The error in measured total factor productivity growth therefore follows a J-curve shape, initially dipping ... then rising". Adjusted TFP is "15.9 percent higher than official measures by the end of 2017" (p. 333). | C5/C6 (critic-r0, critic-r1, optimist-r0) |
+
+### Changes to earlier rows
+- Row 11 (WTT only for significant coefficients): now **NOT FOUND IN SOURCE for both cited sources** (Train: 5 of 14 chapters; De Bekker-Grob: full published text).
+- Row 15 ("trapped"): now **NOT FOUND IN SOURCE in the published version** as well.
+- The "stay UNVERIFIED" list below no longer includes Queiroz, De Bekker-Grob or Camerer & Weber.
+
 ## Debate claims that stay UNVERIFIED (full text paywalled or not retrievable)
 
 | Source | What the debate says about it | Argument IDs |
 |---|---|---|
-| Queiroz, Anand & Baird (2024) | Closest AI-appraisal work (action vs learning autonomy; conceptual; positioned only on p. 13) | O3, criterion 5, C6 |
 | Bogodistov & Ostern (2019) | DCE + WTT precedent in IS; models indirect organisational costs | O1, O3, C6 |
-| De Bekker-Grob et al. (2012) | Source of the "WTT only for significant coefficients" rule; field moving to efficient designs | C3, C4 |
-| Camerer & Weber (1992) | Ambiguity aversion (preferring known-probability bets) | C5 |
 
 The complete list to download through the Maastricht University library is in the next section.
 
@@ -80,52 +126,42 @@ The complete list to download through the Maastricht University library is in th
 
 ## Still to download via the Maastricht University library (most important first)
 
+Updated after the library downloads: Queiroz 2024, De Bekker-Grob 2012, Camerer & Weber 1992 and the published Brynjolfsson et al. 2021 are now checked (see Update 2). Remaining items, most important first:
+
 These items could not be read in full by the assistant. They are ordered by how much the debate leans on them.
 
-1. Queiroz, M., Anand, A., & Baird, A. (2024). Manager appraisal of artificial intelligence investments. *Journal of Management Information Systems, 41*(3), 682-707. DOI 10.1080/07421222.2024.2376383  
-   *Why:* closest prior work; the debate's positioning argument (O3, criterion 5) rests on an abstract. Check what it proposes and whether it is conceptual.
-
-2. Bogodistov, Y., & Ostern, N. (2019). Digitization at any cost? Willingness to trade efficiency for organizational, human, and relational costs. *AMCIS 2019*. https://aisel.aisnet.org/amcis2019/org_transformation_is/org_transformation_is/9/ (open access; our fetcher was blocked, so a browser download should work)  
+1. Bogodistov, Y., & Ostern, N. (2019). Digitization at any cost? Willingness to trade efficiency for organizational, human, and relational costs. *AMCIS 2019*. https://aisel.aisnet.org/amcis2019/org_transformation_is/org_transformation_is/9/ (open access; our fetcher was blocked, so a browser download should work)  
    *Why:* the paper's WTT precedent and closest IS DCE; check its sign conventions and its numeraire.
 
-3. De Bekker-Grob, E. W., Ryan, M., & Gerard, K. (2012). Discrete choice experiments in health economics: A review of the literature. *Health Economics, 21*(2), 145-172. DOI 10.1002/hec.1697  
-   *Why:* does it contain the "WTT only for significant coefficients" rule the paper attributes to it (C3)?
-
-4. Camerer, C., & Weber, M. (1992). Recent developments in modeling preferences: Uncertainty and ambiguity. *Journal of Risk and Uncertainty, 5*(4), 325-370. DOI 10.1007/BF00122575  
-   *Why:* the ambiguity account (C5); whether ambiguity predicts discounting of a stated probability.
-
-5. Kohli, R., & Devaraj, S. (2004). Realizing the business value of information technology investments: An organizational process. *MIS Quarterly Executive, 3*(1), 53-68. https://aisel.aisnet.org/misqe/vol3/iss1/6/ (open access; blocked for our fetcher)  
+2. Kohli, R., & Devaraj, S. (2004). Realizing the business value of information technology investments: An organizational process. *MIS Quarterly Executive, 3*(1), 53-68. https://aisel.aisnet.org/misqe/vol3/iss1/6/ (open access; blocked for our fetcher)  
    *Why:* does it support judging AI and BI "on the same generic dimensions" (paper p. 4)? The year error (2008 vs 2004) is already confirmed.
 
-6. Brynjolfsson, E., Rock, D., & Syverson, C. (2021). The productivity J-curve: How intangibles complement general purpose technologies. *American Economic Journal: Macroeconomics, 13*(1), 333-372. DOI 10.1257/mac.20180386  
-   *Why:* published version, to check for the word "trapped" (paper p. 1); we only read the 2018 working paper.
-
-7. Brynjolfsson, E. (1993). The productivity paradox of information technology. *Communications of the ACM, 36*(12), 66-77. DOI 10.1145/163298.163309 (Unpaywall lists the ACM PDF as open; blocked for our fetcher)  
+3. Brynjolfsson, E. (1993). The productivity paradox of information technology. *Communications of the ACM, 36*(12), 66-77. DOI 10.1145/163298.163309 (Unpaywall lists the ACM PDF as open; blocked for our fetcher)  
    *Why:* we read the working-paper version only.
 
-8. Train, K. E. (2001). *Discrete choice methods with simulation* (2nd ed.), chapters 4, 5, 7-11, 13, 14. DOI 10.1017/CBO9780511805271. The author's site eml.berkeley.edu/books/choice2nd/ has chapter PDFs.  
+4. Train, K. E. (2001). *Discrete choice methods with simulation* (2nd ed.), chapters 4, 5, 7-11, 13, 14. DOI 10.1017/CBO9780511805271. The author's site eml.berkeley.edu/books/choice2nd/ has chapter PDFs.  
    *Why:* we read chapters 1, 2, 3, 6, 12 only; check any rule on significance of coefficients when computing willingness to pay.
 
-9. Haefner, N., Wincent, J., Parida, V., & Gassmann, O. (2021). Artificial intelligence and innovation management: A review, framework, and research agenda. *Technological Forecasting and Social Change, 162*, 120392. DOI 10.1016/j.techfore.2020.120392 (open access per Unpaywall)  
+5. Haefner, N., Wincent, J., Parida, V., & Gassmann, O. (2021). Artificial intelligence and innovation management: A review, framework, and research agenda. *Technological Forecasting and Social Change, 162*, 120392. DOI 10.1016/j.techfore.2020.120392 (open access per Unpaywall)  
    *Why:* the paper cites it both for a strategic-benefit heuristic (p. 3) and as a baseline for impact (p. 14).
 
-10. Henfridsson, O., & Bygstad, B. (2013). The generative mechanisms of digital infrastructure evolution. *MIS Quarterly, 37*(3), 907-931. DOI 10.25300/MISQ/2013/37.3.11  
+6. Henfridsson, O., & Bygstad, B. (2013). The generative mechanisms of digital infrastructure evolution. *MIS Quarterly, 37*(3), 907-931. DOI 10.25300/MISQ/2013/37.3.11  
    *Why:* the paper uses it for modularity-style scaling (p. 14); the abstract does not mention modularity.
 
-11. Mithas, S., & Rust, R. T. (2016). How information technology strategy and investments influence firm performance: Conjecture and empirical evidence. *MIS Quarterly, 40*(1), 223-245. https://www.jstor.org/stable/26628391  
+7. Mithas, S., & Rust, R. T. (2016). How information technology strategy and investments influence firm performance: Conjecture and empirical evidence. *MIS Quarterly, 40*(1), 223-245. https://www.jstor.org/stable/26628391  
    *Why:* used for strategy over purely financial criteria (p. 3).
 
-12. Wamba-Taguimdje, S.-L., Fosso Wamba, S., Kala Kamdjoug, J. R., & Tchatchouang Wanko, C. E. (2020). Influence of artificial intelligence (AI) on firm performance: The business value of AI-based transformation projects. *Business Process Management Journal, 26*(7), 1893-1924. DOI 10.1108/BPMJ-10-2019-0411  
+8. Wamba-Taguimdje, S.-L., Fosso Wamba, S., Kala Kamdjoug, J. R., & Tchatchouang Wanko, C. E. (2020). Influence of artificial intelligence (AI) on firm performance: The business value of AI-based transformation projects. *Business Process Management Journal, 26*(7), 1893-1924. DOI 10.1108/BPMJ-10-2019-0411  
    *Why:* cited with Haefner for investments under uncertainty (p. 3).
 
-13. Bacon, C. J. (1992). The use of decision criteria in selecting information systems/technology investments. *MIS Quarterly, 16*(3), 335-353. DOI 10.2307/249532  
+9. Bacon, C. J. (1992). The use of decision criteria in selecting information systems/technology investments. *MIS Quarterly, 16*(3), 335-353. DOI 10.2307/249532  
    *Why:* source of the cost / impact / probability attribute logic (Table 1).
 
-14. Joshi, K., & Pant, S. (2008). Development of a framework to assess and guide IT investments: An analysis based on a discretionary-mandatory classification. *International Journal of Information Management, 28*(3), 181-193. DOI 10.1016/j.ijinfomgt.2007.09.002  
+10. Joshi, K., & Pant, S. (2008). Development of a framework to assess and guide IT investments: An analysis based on a discretionary-mandatory classification. *International Journal of Information Management, 28*(3), 181-193. DOI 10.1016/j.ijinfomgt.2007.09.002  
    *Why:* we only read an abstract-length extract.
 
-15. Davenport, T. H. (2013). Analytics 3.0. *Harvard Business Review* (December 2013). https://hbr.org/2013/12/analytics-30; Davenport, T. H., & Ronanki, R. (2018). Artificial intelligence for the real world. *Harvard Business Review* (January-February 2018). https://hbr.org/2018/01/artificial-intelligence-for-the-real-world; Davenport, T. H. (1989). The case of the soft software proposal. *Harvard Business Review* (May-June 1989). https://hbr.org/1989/05/the-case-of-the-soft-software-proposal; Ransbotham, S., et al. (2018). Artificial intelligence in business gets real. *MIT Sloan Management Review* (free registration).  
+11. Davenport, T. H. (2013). Analytics 3.0. *Harvard Business Review* (December 2013). https://hbr.org/2013/12/analytics-30; Davenport, T. H., & Ronanki, R. (2018). Artificial intelligence for the real world. *Harvard Business Review* (January-February 2018). https://hbr.org/2018/01/artificial-intelligence-for-the-real-world; Davenport, T. H. (1989). The case of the soft software proposal. *Harvard Business Review* (May-June 1989). https://hbr.org/1989/05/the-case-of-the-soft-software-proposal; Ransbotham, S., et al. (2018). Artificial intelligence in business gets real. *MIT Sloan Management Review* (free registration).  
    *Why:* only teasers read; check the claims on BI vs AI and on the autonomy attribute.
 
-16. Books, if the library has them: Louviere, J. J., Hensher, D. A., Swait, J. D., & Adamowicz, W. (2000), *Stated choice methods*, DOI 10.1017/CBO9780511753831 (listed but not cited in the paper); Hensher, D. A., Rose, J. M., & Greene, W. H. (2015), *Applied choice analysis*, DOI 10.1017/CBO9781316136232; Agrawal, Gans & Goldfarb (2018), *Prediction machines*; Christensen (1997), *The innovator's dilemma*; McAfee & Brynjolfsson (2014), *The second machine age*; Parker & Benson (1988), *Information economics*; Russell & Norvig (2016), *AI: A modern approach*  
+12. Books, if the library has them: Louviere, J. J., Hensher, D. A., Swait, J. D., & Adamowicz, W. (2000), *Stated choice methods*, DOI 10.1017/CBO9780511753831 (listed but not cited in the paper); Hensher, D. A., Rose, J. M., & Greene, W. H. (2015), *Applied choice analysis*, DOI 10.1017/CBO9781316136232; Agrawal, Gans & Goldfarb (2018), *Prediction machines*; Christensen (1997), *The innovator's dilemma*; McAfee & Brynjolfsson (2014), *The second machine age*; Parker & Benson (1988), *Information economics*; Russell & Norvig (2016), *AI: A modern approach*  
    *Why:* lowest priority: they are background for the paper's framing, and no debate argument depends on a specific page.

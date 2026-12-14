@@ -21,7 +21,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 | Abstract limited to headings | 1 |
 | **Not found at all** | 0 |
 
-**Update, 14 December 2026 (second pass).** The table and the sentence above describe the *first pass*, which had no full texts. In the second pass, 17 of the 40 references were checked against a full text (plus 5 of 14 English chapters of Train 2001); 8 books and 15 articles remain unchecked or abstract-only. Each entry below now ends with a **Verification** line, and every checked claim is in [verification-report.md](verification-report.md). Where a Verification line disagrees with the earlier *Core argument*, *Flag* or *Debate hooks* text, the Verification line is the newer and better-grounded one. The first-pass text is left as it was so the journal stays honest about what was known when.
+**Update, 14 December 2026 (second pass).** The table and the sentence above describe the *first pass*, which had no full texts. In the second pass, 17 of the 40 references were checked against a full text (20 of 40 after the library PDFs, see verification-report.md, Update 2) (plus 5 of 14 English chapters of Train 2001); 8 books and 15 articles remained unchecked or abstract-only (12 articles after the library PDFs). Each entry below now ends with a **Verification** line, and every checked claim is in [verification-report.md](verification-report.md). Where a Verification line disagrees with the earlier *Core argument*, *Flag* or *Debate hooks* text, the Verification line is the newer and better-grounded one. The first-pass text is left as it was so the journal stays honest about what was known when.
 
 ## Reference-list integrity checks (found while matching in-text citations to the list)
 
@@ -110,7 +110,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 - **Debate hooks:**
   1. Support: strongest theoretical anchor for why managers might not treat cost as a pure disutility.
   2. Challenge: the J-curve is a dynamic, aggregate-productivity argument; a one-shot stated-choice experiment cannot test it. The paper's explanation that higher cost "signals" complementary investment (pp. 13, 14) is speculation not tested by any variable. The quoted word "trapped" does not appear in the abstract – verify wording and page.
-- **Verification (14 Dec 2026, second pass):** Full text checked, **earlier version**: September 2018 NBER working paper (41 pp., PDF pp. cited). SUPPORTED: J-curve (p. 3); GPTs "enable and require significant complementary investments" (p. 1). NOT FOUND in this version: "trapped" (paper p. 1). Check the AEJ version.
+- **Verification (14 Dec 2026, library PDF):** Full text checked, **published AEJ version** (40 pp.). SUPPORTED: GPTs like AI "enable and require significant complementary investments" (print p. 333); J-curve as measurement error in TFP growth (p. 334). NOT FOUND: "trapped" (0 occurrences), as in the working paper.
 
 ### Camerer, C., & Weber, M. (1992)
 
@@ -121,7 +121,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 - **Debate hooks:**
   1. Support: legitimate alternative account for why stated success probabilities may matter less for a novel technology.
   2. Challenge: ambiguity *aversion* predicts that ambiguous options are penalised, not that the attribute is ignored; a non-significant coefficient (p = .097, n = 34 AI respondents) is weak evidence for "discounting the informational weight". The DCE states numeric probabilities, so there is no manipulated ambiguity.
-- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (Springer; DOI 10.1007/BF00122575; Unpaywall: closed).
+- **Verification (14 Dec 2026, library PDF):** Full text checked (published version, 46 pp.). SUPPORTED: ambiguity aversion = preferring bets on events one knows more about (abstract, print p. 325); ambiguity can come from source credibility (p. 6 / print p. 330). NOT FOUND: the paper's idea that ambiguity makes managers "discount the informational weight" of a stated probability; the reviewed evidence is about preferring or paying to avoid ambiguous bets.
 
 ### Chen, H., Chiang, R. H. L., & Storey, V. C. (2012)
 
@@ -189,7 +189,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 - **Debate hooks:**
   1. Support: legitimises DCE practice and odds-ratio reporting.
   2. Challenge: the review highlights efficient designs and flexible econometric models as the direction of the field; the paper uses random-draw choice sets (p. 6) and binary logistic regressions (p. 9). The abstract does not state the "WTT only for significant coefficients" rule that the paper attributes to it – verify.
-- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (Wiley; DOI 10.1002/hec.1697; Unpaywall: closed). The "WTT only for significant coefficients" rule is still UNVERIFIED.
+- **Verification (14 Dec 2026, library PDF):** Full text checked (published version, 28 pp.). NOT FOUND: the "WTT only for significant coefficients" rule (no occurrence of "significan") and any DCE sample-size norm. SUPPORTED: shift toward efficient designs and flexible models (PDF p. 1 / print p. 145). Also: deleting respondents who fail rationality tests "may be inappropriate" (p. 8 / print p. 152).
 
 ### Ellsberg, D. (1961)
 
@@ -377,7 +377,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 - **Debate hooks:**
   1. Support: the closest prior work on managers' AI investment appraisal; the paper's results could be framed as an empirical test of these propositions.
   2. Challenge: Queiroz et al. split autonomy into two dimensions and tie appraisal to delegation preferences; the paper's single three-level autonomy item blurs this. The work appears only in the discussion, not in hypothesis development – a literature-review/positioning gap. It is conceptual, so it cannot "indicate" empirical findings.
-- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (T&F; DOI 10.1080/07421222.2024.2376383; Unpaywall: closed). Top priority for library download.
+- **Verification (14 Dec 2026, library PDF):** Full text checked (published JMIS version, 27 pp.). SUPPORTED: action autonomy vs learning autonomy, 2 x 2 typology (PDF p. 10 / print p. 690); conceptual, propositions not empirically tested (p. 2, p. 17 / print p. 697). PARTLY SUPPORTED: the paper's p. 13 paraphrase ("indicate ... strategic value"); "strategic value" does not occur, and the source reports no findings. Closest prior work on managers' AI investment appraisal, but theoretical and about delegation preferences, not attribute trade-offs.
 
 ### Rai, A. (2020)
 
