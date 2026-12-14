@@ -1,5 +1,16 @@
 # AI journal – EBC4084 Digital Value Creation, individual paper
 
+## AI Journal summary
+
+**Tool and purpose.** I used Grok Bot, an AI assistant, as a sparring partner while preparing my review of Santos Gabriel (2026), "Valuing the Uncertain: Identifying AI Investment Preferences in Organizations". The aim was to test my reading of the paper against opposing arguments, not to produce text. In line with the course's GenAI policy, I wrote the review myself. Every prompt and output is logged in this repository.
+
+**Workflow (14 December 2026), see diagram.**
+1. **Literature digest.** The assistant summarised the paper's 40 references and noted how the paper uses each one. It then checked them against full texts wherever a legal copy was available (17 of 40); see `literature/verification-report.md`.
+2. **Two opposing agents.** A Critic agent looked for shortcomings (Appendix D, section III) and an Optimist agent looked for strengths (section II). Each had to cite the paper's page or table for every claim. They worked independently first, then answered each other over two rebuttal rounds.
+3. **Judge agent.** A third agent compared the final positions, re-checked the key numbers against the paper, and produced an argument map in bullet points (surviving arguments, score ranges, open questions), without writing review text.
+
+**Outcome.** The debate corrected itself: two of the Critic's early claims were withdrawn after the Optimist's fact-check, and the Optimist dropped one argument when challenged. Both sides converged on Major Revisions. I used the judge's argument map as a starting point and wrote the summary and the critical review myself.
+
 **What this repository is.** The documented record of how generative AI is used while I prepare my individual final paper for *Digital Value Creation* (EBC4084, Maastricht University SBE): a journal-style referee review of the working paper *"Valuing the Uncertain: Identifying AI Investment Preferences in Organizations"* by Victoria Sofia Santos Gabriel ([ICIS 2026 Proceedings](https://aisel.aisnet.org/icis2026/orgstrategy/orgstrategy/3)). The course requires students to keep a journal of GenAI prompts and outputs; this repository is that journal.
 
 > **Statement of authorship.** AI agents in this setup produce **arguments, evidence checks and an argument map**. They do **not** write any text of the review. I read the paper myself and write the summary (Section I) and the review (Sections II-V of the Appendix D form) **myself, in my own words**. Where I use or reject an AI argument, I say so in the "Santiago's decision / what I used" part of the relevant journal entry.
@@ -8,7 +19,7 @@ Deadline: Friday 18 December 2026, 23:59.
 
 ## Journal index (chronological)
 
-All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06-09 are the debate and the Judge memo; entry 10 (my own writing decisions) is **pending**.
+All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06-09 are the debate and the Judge memo, 09b is the full-text literature verification; entry 10 (my own writing decisions) is **pending**.
 
 | # | Date | Step | Agent role | Status | Entry |
 |---|---|---|---|---|---|
@@ -24,6 +35,7 @@ All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06-09 are the d
 | 08a | 2026-12-14 | Rebuttal round 2 (final): Critic | Critic | done | [journal/2026-12-14-08a-rebuttal2-critic.md](journal/2026-12-14-08a-rebuttal2-critic.md) → [debate/critic-r2.md](debate/critic-r2.md) |
 | 08b | 2026-12-14 | Rebuttal round 2 (final): Optimist | Optimist | done | [journal/2026-12-14-08b-rebuttal2-optimist.md](journal/2026-12-14-08b-rebuttal2-optimist.md) → [debate/optimist-r2.md](debate/optimist-r2.md) |
 | 09 | 2026-12-14 | Judge memo (argument map, score ranges, open questions – no prose) | Judge | done | [journal/2026-12-14-09-judge.md](journal/2026-12-14-09-judge.md) → [debate/judge-memo.md](debate/judge-memo.md) |
+| 09b | 2026-12-14 | Literature verification against full texts (17 of 40 checked; claim-by-claim report; Judge addendum) | Executor (research) | done | [journal/2026-12-14-10-literature-verification.md](journal/2026-12-14-10-literature-verification.md) → [literature/verification-report.md](literature/verification-report.md) |
 | 10 | pending | My own verification against the paper and drafting decisions | Santiago | pending | `journal/…-10-my-writing-decisions.md` |
 
 Every entry records: date and time, tool, agent role, the exact prompt or instructions, the output (or a link to it), and my decision on what I used.

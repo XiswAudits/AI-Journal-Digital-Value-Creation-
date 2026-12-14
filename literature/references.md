@@ -21,7 +21,7 @@ Paper under review: Santos Gabriel, V. S. (2026). *Valuing the Uncertain: Identi
 | Abstract limited to headings | 1 |
 | **Not found at all** | 0 |
 
-Full text of a source was **not** obtained for any entry; the strongest basis is a partial text read (Rai 2020; Brynjolfsson 1993 working-paper version; McKinsey 2025 summary page). Where a reference is only a book, its claims are largely unverified.
+**Update, 14 December 2026 (second pass).** The table and the sentence above describe the *first pass*, which had no full texts. In the second pass, 17 of the 40 references were checked against a full text (plus 5 of 14 English chapters of Train 2001); 8 books and 15 articles remain unchecked or abstract-only. Each entry below now ends with a **Verification** line, and every checked claim is in [verification-report.md](verification-report.md). Where a Verification line disagrees with the earlier *Core argument*, *Flag* or *Debate hooks* text, the Verification line is the newer and better-grounded one. The first-pass text is left as it was so the journal stays honest about what was known when.
 
 ## Reference-list integrity checks (found while matching in-text citations to the list)
 
@@ -29,6 +29,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 |---|---|
 | Listed but never cited in the text | Chen et al. (2012); Louviere et al. (2000); McKinsey & Company (2025) under that name |
 | Cited in text but not in the list | McAfee (2024) (p. 1); Raisch & Krakowski (2021) (p. 2); Singla et al. (2025) (p. 14) – see appendix |
+| Second-pass note on Singla et al. (2025) | The McKinsey page names Alex Singla as first author, so this citation is very probably the McKinsey (2025) entry listed under the corporate name; the two integrity rows then describe one mismatch, not two. |
 | Year mismatch | Kohli & Devaraj is cited as 2008 in text and list; the AISeL record (MIS Quarterly Executive vol. 3, iss. 1) is 2004 |
 | Title mismatch | Davenport (1989) is titled "The Case of the *Soft* Software Proposal" on hbr.org; Davenport (2013) at the given URL is titled "Analytics 3.0" |
 
@@ -43,6 +44,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: AI as a prediction technology fits the paper's framing of success probability as a key AI risk parameter.
   2. Challenge: the book's chapter structure puts *judgment* and workflow redesign at the centre of value; the paper's attribute set has no judgment/human-oversight attribute beyond a three-level autonomy item.
+- **Verification (14 Dec 2026, second pass):** Book, not checked. No legal full text; the attribution (AI lowers the cost of prediction, not the risk of a wrong prediction) stays unverified.
 
 ### Bacon, C. J. (1992)
 
@@ -53,6 +55,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: classic grounding for combining financial and strategic criteria.
   2. Challenge: Bacon had 15 criteria and stated (self-reported) use in 1992 for general IS/IT; the paper picks three and treats them as complete for AI. Also a 33-year-old source carries most of the criteria argument.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (JSTOR; DOI 10.2307/249532; Unpaywall: closed). Listed in `verification-report.md` for library download.
 
 ### Benbya, H., Pachidi, S., & Jarvenpaa, S. L. (2021)
 
@@ -63,6 +66,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: legitimate IS anchor for "AI is different from traditional IT".
   2. Challenge: the abstract does not mention modularity, autonomy or adaptability as managerial-evaluation attributes; the paper leans on this editorial for several distinct claims (pp. 1–5). Check the full text before accepting those attributions. An editorial is also agenda-setting, not evidence.
+- **Verification (14 Dec 2026, second pass):** Full text checked (Cambridge repository, submitted version). SUPPORTED: AI is "capable of learning, adjusting their behaviours and making autonomous complex decisions" (PDF p. 3). NOT FOUND: "increased modularity" as a property of AI ("modularization of work", p. 12, is about work).
 
 ### Berente, N., Gu, B., Recker, J., & Santhanam, R. (2021)
 
@@ -73,6 +77,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: autonomy and learning map to the paper's *autonomy* and *adaptability* attributes.
   2. Challenge: *inscrutability* (explainability/opacity) is one of Berente's three facets but is not an attribute in the DCE – a possible omitted attribute. The abstract does not mention *modularity*, yet Table 1 cites Berente for it; verify in the full text.
+- **Verification (14 Dec 2026, second pass):** Full text checked (open-access MISQ special-issue introduction; extracted text, no page numbers). SUPPORTED: three facets autonomy, learning, inscrutability. PARTLY SUPPORTED for "collection of capabilities, not a single technology" (Berente: "not a technology or set of technologies, but a continually evolving frontier of emerging computing capabilities"); "modularity" as an AI attribute is not in the source.
 
 ### Bogodistov, Y., & Ostern, N. (2019)
 
@@ -83,6 +88,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: direct IS precedent for a DCE and a willingness-to-trade metric on digital projects.
   2. Challenge: it models indirect/organizational costs explicitly, whereas the paper says complementary organizational costs are "not explicitly modeled" (p. 5). The paper could have used the precedent to include them. Also not positioned as prior DCE work in the IS investment literature (literature-review gap).
+- **Verification (14 Dec 2026, second pass):** Abstract only. The AISeL record is open access but was blocked for our fetcher; download in a browser or via the library.
 
 ### Brynjolfsson, E. (1993)
 
@@ -93,6 +99,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: the paradox is the course's starting point (Solow) and motivates why ex-ante value is hard to see.
   2. Challenge: the article is about *measured* productivity; the paper converts it into a claim that the paradox "persists because benefits are contingent on adaptation" (p. 2) without evidence of its own. Only the introduction was read here; the article's full list of explanations was not verified.
+- **Verification (14 Dec 2026, second pass):** Full text checked, **other version**: MIT CCS working paper "The Productivity Paradox of Information Technology: Review and Assessment" (HTML), not the CACM article. SUPPORTED at heading level (paradox as a clash of expectations and statistics; four explanations).
 
 ### Brynjolfsson, E., Rock, D., & Syverson, C. (2021)
 
@@ -103,6 +110,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: strongest theoretical anchor for why managers might not treat cost as a pure disutility.
   2. Challenge: the J-curve is a dynamic, aggregate-productivity argument; a one-shot stated-choice experiment cannot test it. The paper's explanation that higher cost "signals" complementary investment (pp. 13, 14) is speculation not tested by any variable. The quoted word "trapped" does not appear in the abstract – verify wording and page.
+- **Verification (14 Dec 2026, second pass):** Full text checked, **earlier version**: September 2018 NBER working paper (41 pp., PDF pp. cited). SUPPORTED: J-curve (p. 3); GPTs "enable and require significant complementary investments" (p. 1). NOT FOUND in this version: "trapped" (paper p. 1). Check the AEJ version.
 
 ### Camerer, C., & Weber, M. (1992)
 
@@ -113,6 +121,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: legitimate alternative account for why stated success probabilities may matter less for a novel technology.
   2. Challenge: ambiguity *aversion* predicts that ambiguous options are penalised, not that the attribute is ignored; a non-significant coefficient (p = .097, n = 34 AI respondents) is weak evidence for "discounting the informational weight". The DCE states numeric probabilities, so there is no manipulated ambiguity.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (Springer; DOI 10.1007/BF00122575; Unpaywall: closed).
 
 ### Chen, H., Chiang, R. H. L., & Storey, V. C. (2012)
 
@@ -123,6 +132,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: could ground the claim that BI is a mature reference technology.
   2. Challenge: Chen et al. describe BI&A as an evolving family (1.0–3.0), so "BI = descriptive reporting" (p. 4) is a simplification; and the uncited entry is a reference-list hygiene point.
+- **Verification (14 Dec 2026, second pass):** Full text checked (author copy, eller.arizona.edu, 25 pp.). BI&A 1.0 = mostly structured data from legacy systems, data warehousing as foundation (PDF p. 3). Listed in the paper but never cited: confirmed.
 
 ### Christensen, C. M. (1997)
 
@@ -133,6 +143,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: general backing for why firms must invest in uncertain disruptive technologies.
   2. Challenge: the description does not support the specific claim that managers accept higher implementation costs for strategic impact; it may even be an argument for *resisting* such investments when customers do not demand them. Weak support for H1.
+- **Verification (14 Dec 2026, second pass):** Book, not checked. The "tolerate higher initial costs" attribution stays unverified.
 
 ### Davenport, T. (1989)
 
@@ -144,6 +155,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: shows that appraisal controversies around "intelligent" systems are decades old.
   2. Challenge: a discussion case, not empirical evidence; title in the reference list differs from the HBR title, and an expert-system precedent undercuts the paper's claim that AI investment appraisal is a *new* problem.
+- **Verification (14 Dec 2026, second pass):** Landing-page teaser only (HBR paywalled). Title mismatch CONFIRMED on hbr.org: "The Case of the Soft Software Proposal" (May-June 1989).
 
 ### Davenport, T. H. (2013)
 
@@ -155,6 +167,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: a practitioner source for BI as the earlier analytics era.
   2. Challenge: the article's own framing is of analytics eras that keep evolving; a trade-magazine piece is a thin basis for the claim that BI is "mature, transparent" in cost, risk and value (p. 2).
+- **Verification (14 Dec 2026, second pass):** Landing-page teaser only (HBR paywalled). Page title is "Analytics 3.0"; the paper's title does not appear on the free page; the "structured data from data warehouses" claim is not visible in the teaser.
 
 ### Davenport, T. H., & Ronanki, R. (2018)
 
@@ -165,6 +178,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: autonomy and risk are real concerns in AI projects.
   2. Challenge: the article's cautionary example is an expensive, ambitious AI project that failed – directly at odds with reading high cost as a positive signal of commitment (pp. 13–14). Also a practitioner piece used to ground a theoretical attribute.
+- **Verification (14 Dec 2026, second pass):** Teaser only (HBR paywalled). Not checked beyond the teaser.
 
 ### De Bekker-Grob, E. W., Ryan, M., & Gerard, K. (2012)
 
@@ -175,6 +189,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: legitimises DCE practice and odds-ratio reporting.
   2. Challenge: the review highlights efficient designs and flexible econometric models as the direction of the field; the paper uses random-draw choice sets (p. 6) and binary logistic regressions (p. 9). The abstract does not state the "WTT only for significant coefficients" rule that the paper attributes to it – verify.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (Wiley; DOI 10.1002/hec.1697; Unpaywall: closed). The "WTT only for significant coefficients" rule is still UNVERIFIED.
 
 ### Ellsberg, D. (1961)
 
@@ -185,6 +200,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: classic reference for ambiguity.
   2. Challenge: Ellsberg's evidence concerns choices among bets with unknown vs. known probabilities; it predicts avoidance of the ambiguous option, not irrelevance of a stated probability. The experiment never varies ambiguity.
+- **Verification (14 Dec 2026, second pass):** Full text checked (JSTOR scan on dklevine.com; extracted text, printed pp. 643-669). SUPPORTED: ambiguity as "a quality depending on the amount, type, reliability and 'unanimity' of information". Replaces the earlier "headings only" basis.
 
 ### Farbey, B., Land, F., & Targett, D. (1992)
 
@@ -195,6 +211,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: evaluation methods depend on the situation, which supports studying preference structure per technology.
   2. Challenge: the abstract does not say that including returns "would lead subjects to consistently favor" high-return projects. Excluding returns removes the central term of an investment decision, so the cost coefficient cannot be read as a cost/benefit trade-off.
+- **Verification (14 Dec 2026, second pass):** Full text checked (AISeL repository, submitted version). PARTLY SUPPORTED: strategic IT has "intangible and uncertain" benefits; 16 decisions mostly appraised by ROI variants or not at all. It does not make the paper's argument about showing returns in a DCE.
 
 ### Haefner, N., Wincent, J., Parida, V., & Gassmann, O. (2021)
 
@@ -205,6 +222,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: a respectable AI-and-management review.
   2. Challenge: the paper cites it twice for opposite purposes – strategic benefit as a heuristic (H1 rationale, p. 3) and impact as "a baseline expectation" that explains why impact is *not* significant (p. 14). The abstract supports neither claim directly.
+- **Verification (14 Dec 2026, second pass):** Abstract only. Open access per Unpaywall, but both copies were blocked for our fetcher; download in a browser.
 
 ### Hauber, A. B., González, J. M., Groothuis-Oudshoorn, C. G. M., Prior, T., Marshall, D. A., Cunningham, C., IJzerman, M. J., & Bridges, J. F. P. (2016)
 
@@ -215,6 +233,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: authoritative methods guidance the paper itself invokes.
   2. Challenge: the report's baseline is conditional logit, whereas the paper uses binary logistic regressions (p. 9) and says it could not estimate the standard model (p. 15). The ESTIMATE checklist offers a ready test of the paper's reporting; the unit of analysis (alternatives vs. choice tasks) is unclear in the paper.
+- **Verification (14 Dec 2026, second pass):** Full text checked (pure.eur.nl). SUPPORTED: conditional logit "one of the most common approaches" (PDF p. 2); report covers checklist item 8 (statistical analysis) and trade-offs such as willingness to pay (p. 3).
 
 ### Henfridsson, O., & Bygstad, B. (2013)
 
@@ -225,6 +244,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: a high-status IS paper on how digital architectures evolve.
   2. Challenge: the abstract does not mention modularity or loose coupling and is about what happens inside infrastructures, not about what managers *prefer* when buying. It supports the paper only by analogy.
+- **Verification (14 Dec 2026, second pass):** Abstract only. The Warwick repository record offered no accessible PDF; check via the library.
 
 ### Hensher, D. A., Rose, J. M., & Greene, W. H. (2015)
 
@@ -235,6 +255,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: standard reference for DCE design and estimation.
   2. Challenge: the blurb lists heterogeneity-aware models (mixed logit, latent class) and attribute-processing strategies – tools that the small, heterogeneous sample (n = 63) would need; the paper uses neither. Prospect-theoretic choice modelling is covered, relevant for H3.
+- **Verification (14 Dec 2026, second pass):** Book, not checked.
 
 ### Hiligsmann, M., Dellaert, B. G., Dirksen, C. D., Van Der Weijden, T., Goemaere, S., Reginster, J.-Y., Watson, V., & Boonen, A. (2014)
 
@@ -245,6 +266,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: demonstrates trade-off reporting in a published DCE.
   2. Challenge: a useful benchmark – 257 respondents, efficient design, opt-out, panel mixed logit and explicit heterogeneity vs. 63 respondents, random design, forced choice, binary logit and no heterogeneity analysis.
+- **Verification (14 Dec 2026, second pass):** Full text checked (BMC open access). SUPPORTED: efficient design, mixed logit panel model, 257 patients (abstract, p. 1).
 
 ### Jonker, M. F., Roudijk, B., & Maas, M. (2022)
 
@@ -255,6 +277,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: confirms dominance tests are commonly used.
   2. Challenge: the cited source *warns against relying on* dominance tests and recommends the RLH test. The paper's observed dominance rates (57% AI, 51% BI) are near chance and are explained away rather than diagnosed.
+- **Verification (14 Dec 2026, second pass):** Full text checked (pure.eur.nl). SUPPORTED: "Dominant and repeated choice tasks are unreliable screening tests ... The RLH test ... provides a more reliable alternative" (PDF p. 2). Heuristic users are "harder to detect than random or flatlining behavior" (p. 5), which weakens the paper's heuristic-check claim.
 
 ### Joshi, K., & Pant, S. (2008)
 
@@ -265,6 +288,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: grounds the traditional cost-benefit logic that BI choices follow.
   2. Challenge: a normative framework that says riskier discretionary projects need *higher* standards sits at odds with the AI result that cost and success probability do not matter. The paper never says whether its scenarios are discretionary or mandatory.
+- **Verification (14 Dec 2026, second pass):** Partial text only (abstract-length extract). "Use of strict financial evaluation criteria is suggested for discretionary projects." Full text paywalled.
 
 ### Kahneman, D., & Tversky, A. (1979)
 
@@ -275,6 +299,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: the standard behavioural frame for choices under risk.
   2. Challenge: prospect theory ties risk-seeking to *losses* and to overweighted *low* probabilities; "risk-seeking when rewards are transformative" is not its core prediction. The theory was built on individuals' choices among risky prospects, not on IT managers' investment decisions (p. 13 presents it as prior research on IT investment).
+- **Verification (14 Dec 2026, second pass):** Full text checked (dklevine.com copy; extracted text, no page numbers). PARTLY SUPPORTED: risk aversion for gains, risk seeking for losses, overweighting of low probabilities; the step to managerial "transformative" investments is the paper's own extension.
 
 ### Kohli, R., & Devaraj, S. (2004)
 
@@ -286,6 +311,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: backs the complementary-asset argument and the need to think beyond selection.
   2. Challenge: the paper cites it as 2008 in text and list, but the AISeL record gives 2004 (vol. 3, iss. 1). A framework for post-investment payoff management does not obviously show that AI and BI can be judged on "the same generic dimensions" (p. 4). A DCE captures only the selection stage.
+- **Verification (14 Dec 2026, second pass):** **Year confirmed 2004** (MIT OpenCourseWare reading list: MIS Quarterly Executive 3, no. 1, pp. 53-68). Full text not retrieved (open access on AISeL; blocked for our fetcher). Content claims remain abstract-based.
 
 ### Louviere, J. J., Hensher, D. A., Swait, J. D., & Adamowicz, W. (2000)
 
@@ -296,6 +322,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: the standard source for stated-choice methods.
   2. Challenge: uncited in the text; its guidance on experimental design and on combining stated and revealed data speaks directly to the paper's stated-preference limitation (p. 14).
+- **Verification (14 Dec 2026, second pass):** Book, not checked. Listed but never cited in the paper: confirmed.
 
 ### McAfee, A., & Brynjolfsson, E. (2014)
 
@@ -306,6 +333,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: popular framing of the digital transformation context.
   2. Challenge: a trade book offers no test of managerial appraisal; a weak anchor for the claim about AI value depending on learning capacity and complements.
+- **Verification (14 Dec 2026, second pass):** Book, not checked.
 
 ### McKinsey & Company. (2025)
 
@@ -316,6 +344,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: contemporary evidence that value comes from redesigning workflows rather than from tools alone.
   2. Challenge: high performers set growth or innovation objectives – i.e. the impact attribute *does* matter in practice, contrary to the null result for expected impact. The survey also gives base rates to compare with the paper's sample (collected Oct 2025–Feb 2026).
+- **Verification (14 Dec 2026, second pass):** Full text of the web article checked (about 19 kB of extracted text, no page numbers). Authors: Alex Singla, Alexander Sukharevsky, Bryce Hall, Lareina Yee, Michael Chui, so "Singla et al. (2025)" is very probably this article. NOT FOUND: any statement that managers tolerate higher initial costs for long-term outcomes.
 
 ### Mithas, S., & Rust, R. T. (2016)
 
@@ -326,6 +355,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: archival evidence that strategic emphasis moderates IT value.
   2. Challenge: the paper compresses this into "strategy over purely financial criteria"; the finding is about *dual* revenue-and-cost emphasis. The paper could use such firm-level evidence to triangulate its stated-preference results.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (JSTOR/MISQ).
 
 ### Parker, M. M., & Benson, R. J. (1988)
 
@@ -336,6 +366,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: the TOC shows a multi-criteria value-and-risk approach (business and technology domains), consistent with combining financial and strategic criteria.
   2. Challenge: it is a 1988 book on pre-AI IT and covers many more value and risk dimensions than three attributes; the paper's research model leans on it four times for a 2026 AI claim.
+- **Verification (14 Dec 2026, second pass):** Book, not checked.
 
 ### Queiroz, M., Anand, A., & Baird, A. (2024)
 
@@ -346,6 +377,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: the closest prior work on managers' AI investment appraisal; the paper's results could be framed as an empirical test of these propositions.
   2. Challenge: Queiroz et al. split autonomy into two dimensions and tie appraisal to delegation preferences; the paper's single three-level autonomy item blurs this. The work appears only in the discussion, not in hypothesis development – a literature-review/positioning gap. It is conceptual, so it cannot "indicate" empirical findings.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (T&F; DOI 10.1080/07421222.2024.2376383; Unpaywall: closed). Top priority for library download.
 
 ### Rai, A. (2020)
 
@@ -356,6 +388,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: legitimate source on inscrutability and trust.
   2. Challenge: the commentary is about explainability, not about autonomy or a "control paradox" – yet the paper uses it for autonomy (pp. 4, 14) and for managers valuing reversibility (p. 13). Mis-attribution risk for several central arguments; inscrutability itself is not an attribute in the DCE.
+- **Verification (14 Dec 2026, second pass):** Full text checked (Springer open-access PDF, 5 pp.). NOT FOUND IN SOURCE: "autonomy", "probabilistic", "reversib", "flexib"; the commentary is about inscrutability, trust and explainability (PDF p. 1).
 
 ### Ransbotham, S., Gerbert, P., Reeves, M., Kiron, D., & Spira, M. (2018)
 
@@ -366,6 +399,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: practitioner evidence that leaders commit deeply to AI.
   2. Challenge: the summary stresses revenue-generating focus, i.e. impact matters to leaders – at odds with the null impact effect; it does not mention uncertainty. Eight years old for a 2025–26 sample.
+- **Verification (14 Dec 2026, second pass):** Teaser only (MIT SMR, free registration). Not checked.
 
 ### Russell, S. J., & Norvig, P. (2016)
 
@@ -376,6 +410,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: standard definitional source for AI.
   2. Challenge: a computer-science textbook is a thin source for claims about managerial value, modularity or adaptability as investment criteria.
+- **Verification (14 Dec 2026, second pass):** Book, not checked.
 
 ### Sting, F. J., Tarakci, M., & Recker, J. (2024)
 
@@ -386,6 +421,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: strategic-competition logic of disruption.
   2. Challenge: the abstract is about firm performance trade-offs in simulations, not about managers' *tolerance for uncertainty*; if anything, disruption may lower absolute performance, which supports a cautious (hedging) reading.
+- **Verification (14 Dec 2026, second pass):** Full text checked (open-access MISQ copy; extracted text, no page numbers). NOT FOUND: any statement that decision-makers tolerate more uncertainty for strategically critical technologies. Closest: "digital disruption is a process fraught with uncertainty".
 
 ### Tervonen, T., Schmidt-Ott, T., Marsh, K., Bridges, J. F. P., Quaife, M., & Janssen, E. (2018)
 
@@ -396,6 +432,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: dominance tests are common.
   2. Challenge: the 0–21% range refers to respondents choosing the **dominated** option. The paper reports choosing the dominant option in 57% (AI) and 51% (BI) of dominant tasks, i.e. 43–49% chose the dominated one – far outside that range and near coin-flip in a forced two-option choice. The paper's "excluded only below 21%" wording appears to invert this.
+- **Verification (14 Dec 2026, second pass):** Full text checked (LSHTM accepted manuscript, 24 pp.). PARTLY SUPPORTED: 0-21% choosing the dominated option holds in the 14 studies with data (p. 7); expected rates reached 49% (p. 7-8); no exclusion threshold of 21% is stated.
 
 ### Train, K. E. (2001)
 
@@ -406,6 +443,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: standard methods reference.
   2. Challenge: it centres on models (e.g. mixed logit) that handle repeated choices per respondent; the paper does not model the panel structure of 7 tasks per respondent.
+- **Verification (14 Dec 2026, second pass):** Book: English chapters 1, 2, 3, 6 and 12 of 14 checked (author's site). SUPPORTED: WTP as ratio of coefficients (ch. 3); panel/repeated-choice treatment (book pp. 50-51, ch. 6 §6.7). NOT FOUND: "WTT only for significant coefficients" in these chapters; the other chapters are unchecked.
 
 ### Van Den Berg, M., Slot, R., Van Steenbergen, M., Faasse, P., & van Vliet, H. (2019)
 
@@ -416,6 +454,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: links architecture to better IT investment decisions.
   2. Challenge: "architecture" here means an organisation's *enterprise architecture* capability, not the modularity of a given AI system; using it to back preferences for modular AI is an equivocation. Associational survey evidence, not causal.
+- **Verification (14 Dec 2026, second pass):** Full text checked (author preprint, 26 pp., not the journal PDF). SUPPORTED: study is about EA maturity and EA artifacts in IT-investment preparation (PDF p. 2); the word "modular" does not occur.
 
 ### Verhoef, P. C., Broekhuizen, T., Bart, Y., Bhattacharya, A., Qi Dong, J., Fabian, N., & Haenlein, M. (2021)
 
@@ -426,6 +465,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: broad context and the point that performance metrics change.
   2. Challenge: generic motivation citation; not specific to investment appraisal or AI.
+- **Verification (14 Dec 2026, second pass):** Full text checked (pure.rug.nl). SUPPORTED: digital transformation "bears consequences for the metrics used to calibrate performance" (PDF p. 2).
 
 ### Wamba-Taguimdje, S.-L., Fosso Wamba, S., Kala Kamdjoug, J. R., & Tchatchouang Wanko, C. E. (2020)
 
@@ -436,6 +476,7 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Debate hooks:**
   1. Support: links AI projects to performance via IT capability theory.
   2. Challenge: vendor-published case studies are selected successes; the abstract does not support the claim that managers use strategic impact as a *heuristic* when evaluating AI investments.
+- **Verification (14 Dec 2026, second pass):** Abstract only, full text paywalled (Emerald; DOI 10.1108/BPMJ-10-2019-0411; Unpaywall: closed).
 
 ## Appendix: cited in the text but missing from the reference list
 
@@ -457,3 +498,4 @@ Full text of a source was **not** obtained for any entry; the strongest basis is
 - **Two candidate sources (unresolved):** (a) the McKinsey state-of-AI 2025 report, whose authors are Alex Singla, Alexander Sukharevsky, Bryce Hall, Lareina Yee and Michael Chui (this would explain why McKinsey (2025) is in the list but not cited by name); (b) a 2025 paper titled *AI investment and labor productivity – a within-country panel analysis* found by title search (84 countries, 12 years; AI investment is positively associated with productivity in simple models but the effect weakens or loses significance with country fixed effects). Which one is meant could not be determined.
 - **Source basis:** Abstract / summary page only.
 - **Debate hooks:** (1) If (a), the report is a descriptive survey and does not show managers tolerating higher costs for strategic outcomes. (2) If (b), it is a macro panel on country-level productivity and says nothing about managerial cost tolerance. Either way the support for the claim on p. 14 is weak, and the citation needs fixing.
+- **Verification (14 Dec 2026, second pass):** The McKinsey article page lists Alex Singla as first author, so reading (a) is the more probable one; the page text contains no statement on managerial cost tolerance. See verification-report.md.
