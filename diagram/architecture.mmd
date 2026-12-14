@@ -1,0 +1,40 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Arial","fontSize":"18px","primaryColor":"#EEF3FB","primaryBorderColor":"#3B5B92","lineColor":"#44546A"},"flowchart":{"curve":"linear","nodeSpacing":50,"rankSpacing":50,"wrappingWidth":420,"padding":14}}}%%
+flowchart TB
+    IN["<b>INPUTS</b> (same for every agent)<br/>1. The working paper under review (Santos Gabriel, 2026)<br/>2. Literature digest of all references in its list + synthesis<br/>3. Course readings (syllabus) + Appendix D reviewer form"]
+
+    subgraph R0["ROUND 0 - independent, no information shared"]
+        direction LR
+        CR["<b>CRITIC agent</b><br/>shortcomings + suggested fixes<br/>maps to Appendix D section III<br/>cites paper page + digest"]
+        OP["<b>OPTIMIST agent</b><br/>strengths + contributions<br/>maps to Appendix D section II<br/>cites paper page + digest"]
+    end
+
+    RB["<b>REBUTTAL ROUNDS 1 and 2</b><br/>each agent receives the other's arguments,<br/>answers them and revises its own position"]
+
+    J["<b>JUDGE agent</b><br/>argument map: which arguments survived<br/>suggested 1-5 score ranges for the 9 criteria, with reasons<br/>recommendation range + open questions<br/><b>explicitly no report prose</b>"]
+
+    S["<b>SANTIAGO</b><br/>checks claims against the paper, decides what to use<br/>writes Section I (summary) and Sections II-V (review) himself"]
+
+    F(["<b>FINAL PAPER</b> - Appendix D format"])
+
+    G[("<b>GitHub AI journal</b> (public repo)<br/>logs every step: prompts, outputs,<br/>Santiago's decisions and what he used")]
+
+    IN --> CR
+    IN --> OP
+    CR --> RB
+    OP --> RB
+    RB --> J
+    J --> S
+    S --> F
+    R0 -.- G
+    RB -.- G
+    J -.- G
+    S -.- G
+
+    classDef agent fill:#E3ECFA,stroke:#3B5B92,stroke-width:2px,color:#10213F;
+    classDef human fill:#FFF3D6,stroke:#B7791F,stroke-width:2.5px,color:#4A3000;
+    classDef store fill:#E6F4EA,stroke:#2F7D4B,stroke-width:2px,color:#12361F;
+    classDef input fill:#F4F4F4,stroke:#777,color:#222;
+    class CR,OP,RB,J agent;
+    class S,F human;
+    class G store;
+    class IN input;
