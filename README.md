@@ -8,7 +8,7 @@ Deadline: Friday 18 December 2026, 23:59.
 
 ## Journal index (chronological)
 
-All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06 onward are the debate and my own use of it and are **pending** (files are added when each step is done).
+All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06-09 are the debate and the Judge memo; entry 10 (my own writing decisions) is **pending**.
 
 | # | Date | Step | Agent role | Status | Entry |
 |---|---|---|---|---|---|
@@ -17,10 +17,13 @@ All times Europe/Amsterdam. Entries 01-05 are the setup; entries 06 onward are t
 | 03 | 2026-12-14 | Literature digest of all 40 references + course links + synthesis themes | Executor (research) | done | [journal/2026-12-14-03-literature-digest.md](journal/2026-12-14-03-literature-digest.md) |
 | 04 | 2026-12-14 | Architecture diagram of the agent debate | Executor (diagram) | done | [journal/2026-12-14-04-architecture-diagram.md](journal/2026-12-14-04-architecture-diagram.md) |
 | 05 | 2026-12-14 | Role instructions for Critic, Optimist and Judge | Executor (drafting prompts) | done | [journal/2026-12-14-05-agent-instructions.md](journal/2026-12-14-05-agent-instructions.md) |
-| 06 | pending | Round 0: Critic and Optimist, independent | Critic, Optimist | pending | `journal/…-06-round-0.md` → [debate/](debate/) |
-| 07 | pending | Rebuttal round 1 | Critic, Optimist | pending | `journal/…-07-rebuttal-1.md` |
-| 08 | pending | Rebuttal round 2 | Critic, Optimist | pending | `journal/…-08-rebuttal-2.md` |
-| 09 | pending | Judge memo (argument map, score ranges, open questions – no prose) | Judge | pending | `journal/…-09-judge-memo.md` |
+| 06a | 2026-12-14 | Round 0: Critic, independent | Critic | done | [journal/2026-12-14-06a-round0-critic.md](journal/2026-12-14-06a-round0-critic.md) → [debate/critic-r0.md](debate/critic-r0.md) |
+| 06b | 2026-12-14 | Round 0: Optimist, independent | Optimist | done | [journal/2026-12-14-06b-round0-optimist.md](journal/2026-12-14-06b-round0-optimist.md) → [debate/optimist-r0.md](debate/optimist-r0.md) |
+| 07a | 2026-12-14 | Rebuttal round 1: Critic | Critic | done | [journal/2026-12-14-07a-rebuttal1-critic.md](journal/2026-12-14-07a-rebuttal1-critic.md) → [debate/critic-r1.md](debate/critic-r1.md) |
+| 07b | 2026-12-14 | Rebuttal round 1: Optimist (incl. fact-check of Critic) | Optimist | done | [journal/2026-12-14-07b-rebuttal1-optimist.md](journal/2026-12-14-07b-rebuttal1-optimist.md) → [debate/optimist-r1.md](debate/optimist-r1.md) |
+| 08a | 2026-12-14 | Rebuttal round 2 (final): Critic | Critic | done | [journal/2026-12-14-08a-rebuttal2-critic.md](journal/2026-12-14-08a-rebuttal2-critic.md) → [debate/critic-r2.md](debate/critic-r2.md) |
+| 08b | 2026-12-14 | Rebuttal round 2 (final): Optimist | Optimist | done | [journal/2026-12-14-08b-rebuttal2-optimist.md](journal/2026-12-14-08b-rebuttal2-optimist.md) → [debate/optimist-r2.md](debate/optimist-r2.md) |
+| 09 | 2026-12-14 | Judge memo (argument map, score ranges, open questions – no prose) | Judge | done | [journal/2026-12-14-09-judge.md](journal/2026-12-14-09-judge.md) → [debate/judge-memo.md](debate/judge-memo.md) |
 | 10 | pending | My own verification against the paper and drafting decisions | Santiago | pending | `journal/…-10-my-writing-decisions.md` |
 
 Every entry records: date and time, tool, agent role, the exact prompt or instructions, the output (or a link to it), and my decision on what I used.
@@ -49,7 +52,7 @@ Source: [diagram/architecture.mmd](diagram/architecture.mmd) (Mermaid). The deba
 | [journal/](journal/) | One markdown file per step: `YYYY-MM-DD-NN-<step>.md`, with prompt, output and my decision. Start here. |
 | [literature/](literature/) | [references.md](literature/references.md) (digest of every reference in the paper's list, with source basis for each), [course-links.md](literature/course-links.md) (related syllabus readings), [synthesis.md](literature/synthesis.md) (cross-cutting themes for the agents) |
 | [agents/](agents/) | The instruction files given to the [Critic](agents/critic.md), [Optimist](agents/optimist.md) and [Judge](agents/judge.md) |
-| [debate/](debate/) | Unedited agent outputs (round 0, rebuttals, judge memo); empty until Phase 2 runs – see [debate/README.md](debate/README.md) |
+| [debate/](debate/) | Unedited agent outputs: round 0, rebuttals and judge memo – see [debate/README.md](debate/README.md) |
 | [diagram/](diagram/) | `architecture.mmd` and `architecture.png` |
 
 ## Copyright note
